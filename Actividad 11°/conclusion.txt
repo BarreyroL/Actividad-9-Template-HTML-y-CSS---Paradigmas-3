@@ -1,0 +1,41 @@
+Parte 3 - Mi reflexión 
+1. ¿Qué diferencias noté entre ambos diseños?
+Cuando probé el diseño adaptativo, me di cuenta de que era como si la página "saltara" entre diferentes versiones cada vez que cambiaba el tamaño de la ventana. Era medio raro porque de repente el color cambiaba completamente y el texto se hacía más grande o pequeño de golpe.
+Con el responsivo fue totalmente diferente - se sentía mucho más natural. Era como si la página "respirara" y se fuera ajustando poco a poco mientras yo movía la ventana. El texto se hacía más grande o pequeño gradualmente, y las cajas se iban acomodando solas.
+
+2. ¿Qué ventajas y desventajas vi en cada uno?
+Del adaptativo me gustó que:
+
+Sabía exactamente cómo se iba a ver en cada dispositivo
+Podía hacer diseños completamente diferentes para móvil y desktop
+Era más fácil controlar cada detalle
+
+Pero no me gustó que:
+Se sentía "cortado" cuando cambiaba de tamaño
+Tuve que escribir mucho más CSS
+Si alguien tiene una tablet rara que no entra en mis rangos, se puede ver mal
+
+Del responsivo me gustó que:
+Se veía fluido y natural
+Con menos código logré que funcionara en cualquier tamaño
+No importa qué dispositivo tengas, se va a ver bien
+
+Pero me costó:
+A veces el texto se veía muy chico o muy grande en ciertos tamaños
+Tenía menos control sobre cómo se veía exactamente
+Fue más difícil hacer que se viera perfecto en todos los tamaños
+
+3. ¿Cuándo usaría cada uno?
+Creo que usaría adaptativo cuando:
+Esté haciendo algo como una tienda online donde necesito que el móvil y desktop sean MUY diferentes
+Tenga tiempo para hacer diseños específicos para cada dispositivo
+Quiera que se vea exactamente como lo diseñé
+
+Y usaría responsivo cuando:
+Esté haciendo mi portfolio personal o un blog
+Tenga poco tiempo para entregar el proyecto
+Quiera algo que funcione bien sin complicarme mucho la vida
+Esté empezando y no quiera escribir tanto CSS
+
+Mi conclusión personal: Como recién estoy aprendiendo, creo que el responsivo me resulta más fácil de entender y usar. Pero ahora entiendo por qué a veces necesito el adaptativo para proyectos más complejos. ¡Está bueno saber que tengo las dos opciones!
+https://github.com/BarreyroL/Actividad-9-Template-HTML-y-CSS---Paradigmas-3

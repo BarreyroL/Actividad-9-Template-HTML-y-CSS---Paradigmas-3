@@ -1,0 +1,66 @@
+ body {
+            margin: 0;
+            font-family: sans-serif;
+            background: #f5f5f5;
+        }
+        
+        .instrucciones {
+            background: #e8f4fd;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #007acc;
+            font-size: 16px;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+            padding: 2%;
+        }
+        
+        .caja {
+            background: lightseagreen;
+            padding: 5%;
+            font-size: 2vw; /* escala según el ancho de la ventana */
+            border-radius: 8px;
+            flex: 1;
+            min-width: 250px; /* mínimo para que no se vea muy pequeño */
+            text-align: center;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .caja:nth-child(1) { background: lightseagreen; }
+        .caja:nth-child(2) { background: mediumpurple; }
+        .caja:nth-child(3) { background: lightcoral; }
+        .caja:nth-child(4) { background: goldenrod; }
+        
+        /* Flexbox responsivo: en pantallas pequeñas se apilan en columna */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .caja {
+                min-width: auto;
+                font-size: 4vw; /* texto más grande en móvil */
+            }
+        }
+        
+        .info {
+            background: white;
+            padding: 15px;
+            margin: 10px;
+            border-left: 4px solid #20b2aa;
+            font-size: 14px;
+        }
+        
+        .caracteristicas {
+            background: #fff3cd;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #ffc107;
+        }

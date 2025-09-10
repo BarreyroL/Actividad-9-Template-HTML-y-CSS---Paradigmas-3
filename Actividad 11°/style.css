@@ -1,0 +1,86 @@
+   body {
+            margin: 0;
+            font-family: sans-serif;
+            background: #f0f0f0;
+        }
+        
+        .caja {
+            background: lightblue;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .info {
+            background: white;
+            padding: 15px;
+            margin: 10px;
+            border-left: 4px solid #007acc;
+            font-size: 14px;
+        }
+        
+        /* Versión móvil */
+        @media (max-width: 480px) {
+            .caja {
+                background: lightgreen;
+                font-size: 14px;
+            }
+            .info::before {
+                content: "📱 Móvil (≤ 480px): ";
+                font-weight: bold;
+            }
+        }
+        
+        /* Versión tablet */
+        @media (min-width: 481px) and (max-width: 768px) {
+            .caja {
+                background: lightcoral;
+                font-size: 18px;
+            }
+            .info::before {
+                content: "📊 Tablet (481px - 768px): ";
+                font-weight: bold;
+            }
+        }
+        
+        /* Versión desktop */
+        @media (min-width: 769px) and (max-width: 1199px) {
+            .caja {
+                background: lightblue;
+                font-size: 22px;
+            }
+            .info::before {
+                content: "💻 Desktop (769px - 1199px): ";
+                font-weight: bold;
+            }
+        }
+        
+        /* NUEVA TAREA: Pantallas grandes */
+        @media (min-width: 1200px) {
+            .caja {
+                background: violet;
+                font-size: 28px;
+            }
+            .info::before {
+                content: "🖥️ Pantalla Grande (≥ 1200px): ";
+                font-weight: bold;
+            }
+        }
+        
+        .instrucciones {
+            background: #e8f4fd;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #007acc;
+        }
+        
+        .breakpoints {
+            background: #fff3cd;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #ffc107;
+        }
